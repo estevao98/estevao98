@@ -70,12 +70,10 @@ Currently focused on:
 
 ## GitHub activity
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=estevao98&show_icons=true&theme=transparent&hide_border=true&hide_title=true" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=estevao98&layout=compact&theme=transparent&hide_border=true" />
+<p>
+  <img src="https://img.shields.io/badge/Public%20repositories-growing-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Private%20work-active-16A34A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Learning%20in%20public-yes-7C3AED?style=for-the-badge" />
 </p>
 
 ---
